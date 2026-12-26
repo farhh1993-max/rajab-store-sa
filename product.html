@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>المنتج | متجر رجب</title>
+<title>المنتج | متجر فرحة</title>
 <meta name="description" content="تفاصيل المنتج والسعر، والطلب على واتساب. الدفع عند الاستلام والتوصيل ٢-٥ أيام داخل السعودية.">
 <meta name="theme-color" content="#0f6b52">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f6b52'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff' font-family='Arial'%3E%D8%B1%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f6b52'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff' font-family='Arial'%3E%D9%81%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body class="has-sticky">
@@ -14,8 +14,8 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="index.html">
-      <span class="brand-mark">ر</span>
-      <span>متجر رجب</span>
+      <span class="brand-mark">ف</span>
+      <span>متجر فرحة</span>
     </a>
     <nav class="nav">
       <a href="index.html#products">المنتجات</a>
@@ -92,7 +92,7 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <h4>متجر رجب</h4>
+        <h4>متجر فرحة</h4>
         <p style="margin:0;font-size:14px;color:#c3d0ca">منتجات مختارة بتوصيل داخل السعودية. الدفع عند الاستلام، والتوصيل ٢-٥ أيام.</p>
       </div>
       <div>
@@ -130,12 +130,12 @@
 
   if (!p) {
     document.getElementById('notfound').hidden = false;
-    document.getElementById('header-wa').href = wa('السلام عليكم، أبغى أستفسر عن منتجات متجر رجب.');
+    document.getElementById('header-wa').href = wa('السلام عليكم، أبغى أستفسر عن منتجات متجر فرحة.');
     document.getElementById('footer-phone').textContent = S.whatsapp_display;
     return;
   }
 
-  document.title = p.name + ' — ' + money(p.price) + ' ريال | متجر رجب';
+  document.title = p.name + ' — ' + money(p.price) + ' ريال | متجر فرحة';
   var md = document.querySelector('meta[name="description"]');
   if (md) md.setAttribute('content', p.name + ' — ' + money(p.price) + ' ريال شامل الشحن. ' + p.short + ' الدفع عند الاستلام والتوصيل ٢-٥ أيام.');
   document.getElementById('crumb').textContent = p.name;
@@ -178,7 +178,7 @@
     var name = document.getElementById('f-name').value.trim();
     var city = document.getElementById('f-city').value.trim();
     var addr = document.getElementById('f-addr').value.trim();
-    return 'السلام عليكم، أبغى أطلب من متجر رجب:\n' +
+    return 'السلام عليكم، أبغى أطلب من متجر فرحة:\n' +
       '• المنتج: ' + p.name + '\n' +
       '• السعر: ' + money(p.price) + ' ريال (شامل الشحن ٣٠ ريال)\n' +
       '• الاسم: ' + (name || '—') + '\n' +
@@ -202,7 +202,7 @@
 
   document.getElementById('header-wa').href = wa('السلام عليكم، أبغى أستفسر عن: ' + p.name);
   var fw = document.getElementById('footer-wa');
-  fw.href = wa('السلام عليكم، أبغى أستفسر عن منتجات متجر رجب.');
+  fw.href = wa('السلام عليكم، أبغى أستفسر عن منتجات متجر فرحة.');
   document.getElementById('footer-phone').textContent = S.whatsapp_display;
 
   document.getElementById('product-root').hidden = false;
