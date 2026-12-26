@@ -125,7 +125,7 @@
   var id = params.get('p');
   var p = S.products.filter(function(x){ return x.id === id; })[0];
 
-  function money(n){ return (Math.round(n*100)/100).toLocaleString('en-US'); }
+  function money(n){ var v=n.toFixed(2); return v.replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function wa(text){ return 'https://wa.me/' + S.whatsapp + '?text=' + encodeURIComponent(text); }
 
   if (!p) {
