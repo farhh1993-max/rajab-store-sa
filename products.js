@@ -1,5 +1,5 @@
 window.STORE = {
-  name: "متجر رجب",
+  name: "متجر فرحة",
   tagline: "الدفع عند الاستلام · التوصيل ٢-٥ أيام",
   whatsapp: "201038842811",
   whatsapp_display: "+20 103 884 2811",
