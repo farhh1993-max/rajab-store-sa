@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الشحن والاستبدال | متجر رجب</title>
+<meta name="description" content="الشحن ٣٠ ريال، التوصيل ٢-٥ أيام، الدفع عند الاستلام، والاستبدال خلال ٧ أيام داخل السعودية.">
+<meta name="theme-color" content="#0f6b52">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f6b52'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff' font-family='Arial'%3E%D8%B1%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark">ر</span><span>متجر رجب</span></a>
+    <nav class="nav">
+      <a href="index.html#products">المنتجات</a>
+      <a href="index.html#how">طريقة الطلب</a>
+      <a href="shipping.html">الشحن والاستبدال</a>
+      <a href="privacy.html">الخصوصية</a>
+    </nav>
+    <a class="header-wa" id="header-wa" href="#" target="_blank" rel="noopener">اطلب على واتساب</a>
+  </div>
+</header>
+
+<main class="wrap page">
+  <h1>الشحن والاستبدال</h1>
+  <p>كل حاجة عن التوصيل والدفع والاستبدال، مكتوبة من غير كلام كتير.</p>
+
+  <h2>الدفع عند الاستلام</h2>
+  <p>الدفع عند الاستلام. تدفع للمندوب لحظة ما الطلب يوصلك، ومفيش أي دفع مقدّم ولا تحويل بنكي.</p>
+
+  <h2>الشحن</h2>
+  <p>الشحن ٣٠ ريال للأوردر، وهو داخل في السعر المعروض على صفحة المنتج. يعني السعر اللي بتشوفه على الصفحة هو الإجمالي اللي بتدفعه عند الاستلام.</p>
+
+  <h2>التوصيل</h2>
+  <p>التوصيل ٢-٥ أيام داخل السعودية، حسب المدينة. بنشحن للعناوين داخل السعودية.</p>
+
+  <h2>الاستبدال</h2>
+  <p>الاستبدال خلال ٧ أيام من يوم الاستلام، بشرط:</p>
+  <ul>
+    <li>المنتج بحالته اللي وصل بيها، ومعه التغليف والملحقات.</li>
+    <li>تبعتلنا على واتساب خلال ٧ أيام من الاستلام، ومعاك صورة أو فيديو يوضح المشكلة.</li>
+    <li>الاستبدال بيتم بنفس المنتج، ولو مش متوفر بنرجع المبلغ المدفوع.</li>
+  </ul>
+
+  <h2>لو الطلب وصل ناقص أو فيه مشكلة</h2>
+  <p>كلّمنا على واتساب على نفس رقم الطلب، وابعت صورة للتغليف والمنتج. بنراجع الطلب ونرتب الاستبدال أو الحل المناسب.</p>
+
+  <h2>الطلب</h2>
+  <p>الطلب على واتساب: بتختار المنتج، وتبعت اسمك ومدينتك وعنوانك. مش محتاج تسجيل ولا حساب.</p>
+
+  <p style="margin-top:22px"><a class="btn btn-primary" id="page-wa" href="#" target="_blank" rel="noopener">كلّمنا على واتساب</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div><h4>متجر رجب</h4><p style="margin:0;font-size:14px;color:#c3d0ca">منتجات مختارة بتوصيل داخل السعودية. الدفع عند الاستلام، والتوصيل ٢-٥ أيام.</p></div>
+      <div><h4>الصفحات</h4><ul><li><a href="index.html">الرئيسية</a></li><li><a href="shipping.html">الشحن والاستبدال</a></li><li><a href="privacy.html">سياسة الخصوصية</a></li></ul></div>
+      <div><h4>تواصل</h4><ul><li><a id="footer-wa" href="#" target="_blank" rel="noopener">واتساب</a></li><li><span id="footer-phone"></span></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p style="margin:0">صور المنتجات من المورد (ksadrop). الأسعار بالريال السعودي وتشمل الشحن ٣٠ ريال.</p></div>
+  </div>
+</footer>
+
+<script src="products.js"></script>
+<script>
+(function(){
+  var S = window.STORE;
+  var text = 'السلام عليكم، أبغى أستفسر عن الشحن أو الاستبدال في متجر رجب.';
+  var url = 'https://wa.me/' + S.whatsapp + '?text=' + encodeURIComponent(text);
+  document.getElementById('header-wa').href = url;
+  document.getElementById('page-wa').href = url;
+  document.getElementById('footer-wa').href = url;
+  document.getElementById('footer-phone').textContent = S.whatsapp_display;
+})();
+</script>
+</body>
+</html>

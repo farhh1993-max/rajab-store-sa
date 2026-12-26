@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المنتج | متجر رجب</title>
+<meta name="description" content="تفاصيل المنتج والسعر، والطلب على واتساب. الدفع عند الاستلام والتوصيل ٢-٥ أيام داخل السعودية.">
+<meta name="theme-color" content="#0f6b52">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f6b52'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff' font-family='Arial'%3E%D8%B1%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="has-sticky">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">ر</span>
+      <span>متجر رجب</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html#products">المنتجات</a>
+      <a href="index.html#how">طريقة الطلب</a>
+      <a href="shipping.html">الشحن والاستبدال</a>
+      <a href="privacy.html">الخصوصية</a>
+    </nav>
+    <a class="header-wa" id="header-wa" href="#" target="_blank" rel="noopener">اطلب على واتساب</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav aria-label="مسار" style="font-size:14px;color:#5b6b64;padding-top:14px">
+    <a href="index.html" style="text-decoration:none">الرئيسية</a> / <span id="crumb">المنتج</span>
+  </nav>
+
+  <div class="product" id="product-root" hidden>
+    <div>
+      <div class="gallery-main">
+        <img id="main-img" src="" alt="" width="900" height="900">
+      </div>
+      <div class="thumbs" id="thumbs"></div>
+    </div>
+
+    <div>
+      <h1 id="p-name"></h1>
+      <p class="short" id="p-short"></p>
+
+      <div class="buybox">
+        <p class="price" id="p-price"></p>
+        <ul class="breakdown">
+          <li><span>سعر المنتج</span><span id="b-price"></span></li>
+          <li><span>الشحن ٣٠ ريال</span><span>مشمول</span></li>
+          <li><span>الإجمالي عند الاستلام</span><span id="b-total"></span></li>
+        </ul>
+
+        <form id="order-form" autocomplete="on">
+          <div class="field">
+            <label for="f-name">الاسم</label>
+            <input id="f-name" name="name" type="text" placeholder="اسمك الكامل" required>
+          </div>
+          <div class="field">
+            <label for="f-city">المدينة</label>
+            <input id="f-city" name="city" type="text" placeholder="مثال: الرياض" required>
+          </div>
+          <div class="field">
+            <label for="f-addr">الحي والعنوان</label>
+            <textarea id="f-addr" name="addr" rows="2" placeholder="الحي، الشارع، رقم المبنى، أقرب معلم" required></textarea>
+          </div>
+          <button class="btn btn-primary order-btn" id="order-btn" type="submit">اطلب على واتساب</button>
+          <p class="micro">الدفع عند الاستلام · التوصيل ٢-٥ أيام · الاستبدال خلال ٧ أيام</p>
+        </form>
+      </div>
+
+      <h2 style="font-size:19px;margin:24px 0 4px">المواصفات</h2>
+      <table class="specs"><tbody id="p-specs"></tbody></table>
+
+      <h2 style="font-size:19px;margin:24px 0 4px">عن المنتج</h2>
+      <div class="prose"><p id="p-desc" style="margin:0"></p></div>
+
+      <div class="note">صور المنتجات من المورد (ksadrop)، والمواصفات مكتوبة زي ما هي عند المورد.</div>
+    </div>
+  </div>
+
+  <p id="notfound" hidden style="padding:40px 0">المنتج مش موجود. <a href="index.html#products">شوف كل المنتجات</a>.</p>
+</main>
+
+<div class="sticky-bar" id="sticky" hidden>
+  <p class="price" id="s-price"></p>
+  <button class="btn btn-primary" id="s-order" type="button">اطلب على واتساب</button>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>متجر رجب</h4>
+        <p style="margin:0;font-size:14px;color:#c3d0ca">منتجات مختارة بتوصيل داخل السعودية. الدفع عند الاستلام، والتوصيل ٢-٥ أيام.</p>
+      </div>
+      <div>
+        <h4>الصفحات</h4>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="shipping.html">الشحن والاستبدال</a></li>
+          <li><a href="privacy.html">سياسة الخصوصية</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <ul>
+          <li><a id="footer-wa" href="#" target="_blank" rel="noopener">واتساب</a></li>
+          <li><span id="footer-phone"></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p style="margin:0">صور المنتجات من المورد (ksadrop). الأسعار بالريال السعودي وتشمل الشحن ٣٠ ريال.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="products.js"></script>
+<script>
+(function(){
+  var S = window.STORE;
+  var params = new URLSearchParams(location.search);
+  var id = params.get('p');
+  var p = S.products.filter(function(x){ return x.id === id; })[0];
+
+  function money(n){ return (Math.round(n*100)/100).toLocaleString('en-US'); }
+  function wa(text){ return 'https://wa.me/' + S.whatsapp + '?text=' + encodeURIComponent(text); }
+
+  if (!p) {
+    document.getElementById('notfound').hidden = false;
+    document.getElementById('header-wa').href = wa('السلام عليكم، أبغى أستفسر عن منتجات متجر رجب.');
+    document.getElementById('footer-phone').textContent = S.whatsapp_display;
+    return;
+  }
+
+  document.title = p.name + ' — ' + money(p.price) + ' ريال | متجر رجب';
+  var md = document.querySelector('meta[name="description"]');
+  if (md) md.setAttribute('content', p.name + ' — ' + money(p.price) + ' ريال شامل الشحن. ' + p.short + ' الدفع عند الاستلام والتوصيل ٢-٥ أيام.');
+  document.getElementById('crumb').textContent = p.name;
+
+  document.getElementById('p-name').textContent = p.name;
+  document.getElementById('p-short').textContent = p.short;
+  document.getElementById('p-price').innerHTML = money(p.price) + ' <small>ريال · شامل الشحن</small>';
+  document.getElementById('b-price').textContent = money(p.price) + ' ريال';
+  document.getElementById('b-total').textContent = money(p.price) + ' ريال';
+  document.getElementById('s-price').textContent = money(p.price) + ' ريال';
+  document.getElementById('p-desc').textContent = p.desc;
+
+  var main = document.getElementById('main-img');
+  main.src = p.images[0];
+  main.alt = p.name;
+
+  var thumbs = document.getElementById('thumbs');
+  p.images.forEach(function(src, i){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-current', i === 0 ? 'true' : 'false');
+    b.setAttribute('aria-label', 'صورة ' + (i+1));
+    b.innerHTML = '<img src="' + src + '" alt="" loading="lazy" width="64" height="64">';
+    b.addEventListener('click', function(){
+      main.src = src;
+      [].forEach.call(thumbs.children, function(c){ c.setAttribute('aria-current','false'); });
+      b.setAttribute('aria-current','true');
+    });
+    thumbs.appendChild(b);
+  });
+
+  var tb = document.getElementById('p-specs');
+  p.specs.forEach(function(row){
+    var tr = document.createElement('tr');
+    tr.innerHTML = '<th scope="row">' + row[0] + '</th><td>' + row[1] + '</td>';
+    tb.appendChild(tr);
+  });
+
+  function message(){
+    var name = document.getElementById('f-name').value.trim();
+    var city = document.getElementById('f-city').value.trim();
+    var addr = document.getElementById('f-addr').value.trim();
+    return 'السلام عليكم، أبغى أطلب من متجر رجب:\n' +
+      '• المنتج: ' + p.name + '\n' +
+      '• السعر: ' + money(p.price) + ' ريال (شامل الشحن ٣٠ ريال)\n' +
+      '• الاسم: ' + (name || '—') + '\n' +
+      '• المدينة: ' + (city || '—') + '\n' +
+      '• الحي والعنوان: ' + (addr || '—');
+  }
+
+  function go(){
+    window.open(wa(message()), '_blank', 'noopener');
+  }
+
+  document.getElementById('order-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    go();
+  });
+  document.getElementById('s-order').addEventListener('click', function(){
+    var form = document.getElementById('order-form');
+    if (form.reportValidity()) go();
+    else form.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+
+  document.getElementById('header-wa').href = wa('السلام عليكم، أبغى أستفسر عن: ' + p.name);
+  var fw = document.getElementById('footer-wa');
+  fw.href = wa('السلام عليكم، أبغى أستفسر عن منتجات متجر رجب.');
+  document.getElementById('footer-phone').textContent = S.whatsapp_display;
+
+  document.getElementById('product-root').hidden = false;
+  document.getElementById('sticky').hidden = false;
+})();
+</script>
+</body>
+</html>
