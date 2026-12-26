@@ -15,7 +15,7 @@ window.STORE = {
       short: "شاشة 10.95 بوصة، 128 جيجا تخزين، بطارية 8200 مللي أمبير",
       price: 345.5,
       cost: 195,
-      badge: "الأكثر طلبًا",
+      badge: "",
       image: "https://cdn.shopify.com/s/files/1/0866/8699/0652/files/imgi_8_201daa4c-6e36-419a-87c0-34ab73bcdb28.avif?v=1789980152&width=900",
       images: [
         "https://cdn.shopify.com/s/files/1/0866/8699/0652/files/imgi_8_201daa4c-6e36-419a-87c0-34ab73bcdb28.avif?v=1789980152&width=900",
